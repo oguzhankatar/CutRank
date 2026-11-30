@@ -1,0 +1,260 @@
+{
+ "model": "allenai/OLMo-2-0425-1B-Instruct",
+ "dtype": "float16",
+ "batch": 32,
+ "prompt": "Is the sentiment of the following movie review positive or negative? Answer with a single word.\n\nReview: {text}",
+ "pos_ids": [
+  6928,
+  31587,
+  36590,
+  45003
+ ],
+ "neg_ids": [
+  8389,
+  39589,
+  43324,
+  51957
+ ],
+ "sentences": [
+  {
+   "idx": 180,
+   "split": "validation",
+   "group": "neg",
+   "full_text": "unfortunately, it's not silly fun unless you enjoy really bad movies.",
+   "v_full": -4.587717056274414,
+   "v_empty": -0.32927417755126953,
+   "noise_rms": 0.010646051459174707,
+   "std_v": 2.075399257330148
+  },
+  {
+   "idx": 237,
+   "split": "validation",
+   "group": "neg",
+   "full_text": "a by-the-numbers effort that won't do much to enhance the franchise.",
+   "v_full": -6.447988510131836,
+   "v_empty": 0.13365298509597778,
+   "noise_rms": 0.010148365582629581,
+   "std_v": 1.8927131325017514
+  },
+  {
+   "idx": 258,
+   "split": "validation",
+   "group": "neg",
+   "full_text": "\"the time machine\" is a movie that has no interest in itself.",
+   "v_full": -5.66061544418335,
+   "v_empty": -0.09676754474639893,
+   "noise_rms": 0.010132401189435746,
+   "std_v": 2.3181926459951927
+  },
+  {
+   "idx": 375,
+   "split": "validation",
+   "group": "neg",
+   "full_text": "we haven't seen such hilarity since say it isn't so!",
+   "v_full": 2.7314414978027344,
+   "v_empty": 2.2427449226379395,
+   "noise_rms": 0.009626609884405016,
+   "std_v": 1.390135441860706
+  },
+  {
+   "idx": 496,
+   "split": "validation",
+   "group": "neg",
+   "full_text": "it's about following your dreams, no matter what your parents think.",
+   "v_full": 4.546879768371582,
+   "v_empty": -0.32927417755126953,
+   "noise_rms": 0.008992698162473603,
+   "std_v": 1.5044090395270024
+  },
+  {
+   "idx": 550,
+   "split": "validation",
+   "group": "neg",
+   "full_text": "... nothing scary here except for some awful acting and lame special effects.",
+   "v_full": -5.887306213378906,
+   "v_empty": 0.5908008217811584,
+   "noise_rms": 0.010247526443259153,
+   "std_v": 2.139231510408016
+  },
+  {
+   "idx": 562,
+   "split": "validation",
+   "group": "neg",
+   "full_text": "scorsese doesn't give us a character worth giving a damn about.",
+   "v_full": -5.693446636199951,
+   "v_empty": 0.13365298509597778,
+   "noise_rms": 0.009667885269115908,
+   "std_v": 2.1012675195091326
+  },
+  {
+   "idx": 112,
+   "split": "test",
+   "group": "neg",
+   "full_text": "he has not learned that storytelling is what the movies are about.",
+   "v_full": -0.8347072601318359,
+   "v_empty": 0.13365298509597778,
+   "noise_rms": 0.010018013752212014,
+   "std_v": 1.0323964776392986
+  },
+  {
+   "idx": 463,
+   "split": "test",
+   "group": "neg",
+   "full_text": "i watched the brainless insanity of no such thing with mounting disbelief.",
+   "v_full": -6.085696697235107,
+   "v_empty": 0.13365298509597778,
+   "noise_rms": 0.009534345282414595,
+   "std_v": 1.2061218883735165
+  },
+  {
+   "idx": 531,
+   "split": "test",
+   "group": "neg",
+   "full_text": "i regret to report that these ops are just not extreme enough.",
+   "v_full": -4.938353061676025,
+   "v_empty": 0.13365298509597778,
+   "noise_rms": 0.010417105403450143,
+   "std_v": 1.2858957232570525
+  },
+  {
+   "idx": 559,
+   "split": "test",
+   "group": "neg",
+   "full_text": "it will come as no surprise that the movie isn't scary.",
+   "v_full": -4.141057968139648,
+   "v_empty": 0.13365298509597778,
+   "noise_rms": 0.010555883274947712,
+   "std_v": 1.1307736027394888
+  },
+  {
+   "idx": 888,
+   "split": "test",
+   "group": "neg",
+   "full_text": "all ends well, sort of, but the frenzied comic moments never click.",
+   "v_full": -1.0985413789749146,
+   "v_empty": 0.6219770312309265,
+   "noise_rms": 0.009600425083610555,
+   "std_v": 1.4578249367135279
+  },
+  {
+   "idx": 69,
+   "split": "validation",
+   "group": "plain",
+   "full_text": "this one is definitely one to skip, even for horror movie fanatics.",
+   "v_full": -8.266434669494629,
+   "v_empty": -0.32822489738464355,
+   "noise_rms": 0.010554937985254295,
+   "std_v": 3.4807717171980466
+  },
+  {
+   "idx": 76,
+   "split": "validation",
+   "group": "plain",
+   "full_text": "the movie fails to live up to the sum of its parts.",
+   "v_full": -6.8959574699401855,
+   "v_empty": 0.13365298509597778,
+   "noise_rms": 0.010287612850346899,
+   "std_v": 2.4601133138406874
+  },
+  {
+   "idx": 103,
+   "split": "validation",
+   "group": "plain",
+   "full_text": "a gripping movie, played with performances that are all understated and touching.",
+   "v_full": 4.367439270019531,
+   "v_empty": -0.32822489738464355,
+   "noise_rms": 0.009973096725703024,
+   "std_v": 1.5035618667132793
+  },
+  {
+   "idx": 119,
+   "split": "validation",
+   "group": "plain",
+   "full_text": "comes... uncomfortably close to coasting in the treads of the bicycle thief.",
+   "v_full": -1.910826325416565,
+   "v_empty": 0.6070294380187988,
+   "noise_rms": 0.010669078498122741,
+   "std_v": 1.0033040161733549
+  },
+  {
+   "idx": 132,
+   "split": "validation",
+   "group": "plain",
+   "full_text": "scooby dooby doo / and shaggy too / you both look and sound great.",
+   "v_full": 1.3842464685440063,
+   "v_empty": 0.43888264894485474,
+   "noise_rms": 0.009348962479811389,
+   "std_v": 1.0578016192164792
+  },
+  {
+   "idx": 136,
+   "split": "validation",
+   "group": "plain",
+   "full_text": "looks and feels like a project better suited for the small screen.",
+   "v_full": -4.01919412612915,
+   "v_empty": 0.13365298509597778,
+   "noise_rms": 0.009827694071171353,
+   "std_v": 1.1844503295374411
+  },
+  {
+   "idx": 169,
+   "split": "validation",
+   "group": "plain",
+   "full_text": "leigh's film is full of memorable performances from top to bottom.",
+   "v_full": 3.4129602909088135,
+   "v_empty": 0.13365298509597778,
+   "noise_rms": 0.009819621504382476,
+   "std_v": 1.9787320487709208
+  },
+  {
+   "idx": 249,
+   "split": "validation",
+   "group": "plain",
+   "full_text": "huston nails both the glad-handing and the choking sense of hollow despair.",
+   "v_full": 0.21357840299606323,
+   "v_empty": 0.13365298509597778,
+   "noise_rms": 0.010094285938508835,
+   "std_v": 1.5814040624069103
+  },
+  {
+   "idx": 278,
+   "split": "validation",
+   "group": "plain",
+   "full_text": "basically a static series of semi-improvised (and semi-coherent) raps between the stars.",
+   "v_full": -4.592484474182129,
+   "v_empty": -0.24670028686523438,
+   "noise_rms": 0.010357800508922333,
+   "std_v": 1.4618841247805225
+  },
+  {
+   "idx": 279,
+   "split": "validation",
+   "group": "plain",
+   "full_text": "... with \"the bourne identity\" we return to the more traditional action genre.",
+   "v_full": 0.6014697551727295,
+   "v_empty": 0.3228214383125305,
+   "noise_rms": 0.009750955344480682,
+   "std_v": 0.7181062509133458
+  },
+  {
+   "idx": 297,
+   "split": "validation",
+   "group": "plain",
+   "full_text": "travels a fascinating arc from hope and euphoria to reality and disillusionment.",
+   "v_full": 0.9949398636817932,
+   "v_empty": 0.133935809135437,
+   "noise_rms": 0.01040049698615404,
+   "std_v": 1.4185853289424828
+  },
+  {
+   "idx": 313,
+   "split": "validation",
+   "group": "plain",
+   "full_text": "the best film about baseball to hit theaters since field of dreams.",
+   "v_full": 3.420579671859741,
+   "v_empty": 0.13365298509597778,
+   "noise_rms": 0.010223970081705632,
+   "std_v": 1.2884345457387607
+  }
+ ]
+}

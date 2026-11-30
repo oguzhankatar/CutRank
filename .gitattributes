@@ -1,0 +1,7 @@
+# keep line endings as committed (LF) on every platform
+* text=auto eol=lf
+*.png binary
+*.npz binary
+*.json binary
+# the reproduction package is kept byte for byte, as used for the paper
+reproduce/** -text

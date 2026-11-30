@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cutrank"
+version = "1.0.0"
+description = "Cut ranks, Schmidt spectra and tensor-train structure of coalitional value tensors"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Oguzhan Katar", email = "okatar@firat.edu.tr" }]
+requires-python = ">=3.9"
+keywords = ["Shapley values", "interaction indices", "Harsanyi dividends", "tensor train", "matrix product states",
+            "entanglement", "explainable AI", "cooperative games"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = ["numpy>=1.22", "scipy>=1.8"]
+
+[project.optional-dependencies]
+llm = ["torch>=2.0", "transformers>=4.45"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+cutrank = "cutrank.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/oguzhankatar/CutRank"
+
+[tool.setuptools]
+packages = ["cutrank"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

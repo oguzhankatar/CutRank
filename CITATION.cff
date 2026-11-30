@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use CutRank, please cite it as below."
+title: "CutRank: cut ranks, Schmidt spectra and tensor-train structure of coalitional value tensors"
+type: software
+version: 1.0.0
+date-released: 2026-11-30
+license: MIT
+repository-code: "https://github.com/oguzhankatar/CutRank"
+keywords:
+  - Shapley values
+  - interaction indices
+  - Harsanyi dividends
+  - tensor networks
+  - matrix product states
+  - entanglement entropy
+  - explainable artificial intelligence
+authors:
+  - family-names: Katar
+    given-names: Oguzhan
+    orcid: "https://orcid.org/0000-0002-5628-3543"
+    affiliation: "Department of Software Engineering, Faculty of Technology, Firat University, Elazig, Türkiye"
+    email: okatar@firat.edu.tr
