@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use CutRank, please cite it as below."
+message: "If you use CutRank, please cite the paper below."
 title: "CutRank: cut ranks, Schmidt spectra and tensor-train structure of coalitional value tensors"
 type: software
 version: 1.0.0
@@ -20,3 +20,20 @@ authors:
     orcid: "https://orcid.org/0000-0002-5628-3543"
     affiliation: "Department of Software Engineering, Faculty of Technology, Firat University, Elazig, Türkiye"
     email: okatar@firat.edu.tr
+
+preferred-citation:
+  type: article
+  title: "Cut Rank of Coalitional Value Tensors Counts Cross-Cut Harsanyi Interactions"
+  authors:
+    - family-names: Katar
+      given-names: Oguzhan
+      orcid: "https://orcid.org/0000-0002-5628-3543"
+  year: 2026
+  journal: "arXiv preprint"
+  identifiers:
+    - type: other
+      value: "arXiv:2611.41712"
+      description: "arXiv identifier (cs.LG)"
+    - type: doi
+      value: "10.48550/arXiv.2611.41712"
+  url: "https://arxiv.org/abs/2611.41712"

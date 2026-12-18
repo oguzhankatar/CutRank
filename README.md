@@ -242,15 +242,18 @@ ranks are cached and revisited cuts cost nothing.
 
 ## Citation
 
-The paper is under review. Until it is published, please cite this repository:
+If you use CutRank, please cite the paper ([arXiv:2611.41712](https://arxiv.org/abs/2611.41712)):
 
 ```bibtex
 @misc{katar2026cutrank,
-  author       = {Katar, Oguzhan},
-  title        = {{CutRank}: cut ranks, {Schmidt} spectra and tensor-train structure of coalitional value tensors},
-  year         = {2026},
-  howpublished = {\url{https://github.com/oguzhankatar/CutRank}},
-  note         = {Code and data}
+  title         = {Cut Rank of Coalitional Value Tensors Counts Cross-Cut {Harsanyi} Interactions},
+  author        = {Katar, Oguzhan},
+  year          = {2026},
+  eprint        = {2611.41712},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  doi           = {10.48550/arXiv.2611.41712},
+  url           = {https://arxiv.org/abs/2611.41712}
 }
 ```
 
