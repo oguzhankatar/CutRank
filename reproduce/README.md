@@ -30,6 +30,11 @@ python analyze.py values_qwen3_1p7b.npz values_qwen3_4b.npz values_qwen3_8b.npz 
 
 The same tensors are bundled for the library in `examples/data/sst2_value_tensors.npz`.
 
+## Study of 1,960 value tables
+
+[`llm_study/`](llm_study/) measures cut ranks, player orderings, the truncation certificate and Shapley values after
+truncation on the exact value tables of nine language models; see [`llm_study/README.md`](llm_study/README.md).
+
 ## Layout
 
 | Path | Content |
@@ -40,3 +45,4 @@ The same tensors are bundled for the library in `examples/data/sst2_value_tensor
 | `llm_pilot/analyze.py` | eps-ranks, cross-cut shares, Renyi entropies, interaction orders, word order against random orders, negation comparison |
 | `llm_pilot/values_*.npz`, `values_*.json` | measured tensors and per-sentence metadata |
 | `llm_pilot/results.json`, `analyze_output.txt` | stored results of the analysis |
+| `llm_study/` | protocol, scripts and stored outputs of the study of 1,960 value tables |

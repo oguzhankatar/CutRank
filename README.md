@@ -190,7 +190,9 @@ python verify.py               # Theorems 1-5 and Propositions 1-7 on 6,720 rand
 ```
 
 See [`reproduce/README.md`](reproduce/README.md) for the pilot: sentence selection, measurement, analysis and the
-stored value tensors of the six models.
+stored value tensors of the six models. [`reproduce/llm_study/`](reproduce/llm_study/) extends the measurements to
+the 1,960 value tables of [ExactLLM](https://github.com/oguzhankatar/ExactLLM): nine models, four tasks, 12 and 16
+words. Statement numbers in this repository are those of [arXiv:2611.41712](https://arxiv.org/abs/2611.41712).
 
 ## Repository layout
 
@@ -198,7 +200,7 @@ stored value tensors of the six models.
 cutrank/           the library: transforms, cut ranks, generic ranks, entropies, tensor trains, games, LLM tensors
 examples/          short scripts and the value tensors of six language models on 24 sentences
 tests/             unit tests of every statement the library relies on
-reproduce/         the paper's numerical verification and language-model pilot, with stored results
+reproduce/         numerical verification, language-model pilot and the study of 1,960 value tables, with stored results
 assets/            figures of this page
 ```
 
